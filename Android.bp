@@ -7711,6 +7711,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcamera_scene.so",
             ],
             shared_libs: [
+                "libsnpe_cxxabi_shim",
                 "libSNPE",
                 "libc++_shared",
                 "liblog",
@@ -8235,6 +8236,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libceres.so",
             ],
             shared_libs: [
+                "libsnpe_cxxabi_shim",
                 "liblog",
                 "libm",
                 "libc++_shared",
@@ -8940,6 +8942,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmialgo_ai_vision.so",
             ],
             shared_libs: [
+                "libsnpe_cxxabi_shim",
                 "libSNPE",
                 "libc++_shared",
                 "libm",
@@ -9022,6 +9025,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmialgo_ellc.so",
             ],
             shared_libs: [
+                "libsnpe_cxxabi_shim",
                 "libOpenCL",
                 "libdmabufheap",
                 "libcdsprpc",
@@ -9263,6 +9267,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmialgo_snsc.so",
             ],
             shared_libs: [
+                "libsnpe_cxxabi_shim",
                 "libOpenCL",
                 "libdmabufheap",
                 "libcdsprpc",
@@ -10233,6 +10238,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/librelight_only.so",
             ],
             shared_libs: [
+                "libsnpe_cxxabi_shim",
                 "libGLESv3",
                 "libEGL",
                 "liblog",
@@ -10449,6 +10455,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsupermoon.so",
             ],
             shared_libs: [
+                "libsnpe_cxxabi_shim",
                 "libSNPE",
                 "libc++_shared",
                 "libc",
@@ -10673,6 +10680,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libvideofilter_only.so",
             ],
             shared_libs: [
+                "libsnpe_cxxabi_shim",
                 "libGLESv3",
                 "libEGL",
                 "liblog",
