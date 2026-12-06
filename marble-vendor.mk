@@ -882,6 +882,7 @@ PRODUCT_PACKAGES += \
     libmiphone_capture_bokeh \
     libmiphone_preview_bokeh \
     libmis_plugin_morpho \
+    libmis_plugin_vidhance \
     libmmcamera_bestats \
     libmmcamera_cac3 \
     libmmcamera_lscv35 \
