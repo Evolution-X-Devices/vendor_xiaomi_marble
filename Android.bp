@@ -7156,6 +7156,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libalLDC.so",
             ],
             shared_libs: [
+                "libsnpe_cxxabi_shim",
                 "libc++_shared",
                 "liblog",
                 "libGLESv3",
