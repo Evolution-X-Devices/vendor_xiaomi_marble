@@ -24,9 +24,9 @@
         <minimumLux>6001</minimumLux>
         <!-- Time limitation for HBM-->
         <timing>
-            <timeWindowSecs>0</timeWindowSecs>
-            <timeMaxSecs>0</timeMaxSecs>
-            <timeMinSecs>0</timeMinSecs>
+            <timeWindowSecs>1800</timeWindowSecs>
+            <timeMaxSecs>600</timeMaxSecs>
+            <timeMinSecs>60</timeMinSecs>
         </timing>
         <!--Refresh rate limitation when the device is in HBM -->
         <!-- <refreshRate>
@@ -36,8 +36,8 @@
         <!-- Thermal limitation for HBM -->
         <thermalStatusLimit>critical</thermalStatusLimit>
         <!-- Low power mode limitation for HBM -->
-        <allowInLowPowerMode>true</allowInLowPowerMode>
-        <minimumHdrPercentOfScreen>0</minimumHdrPercentOfScreen>
+        <allowInLowPowerMode>false</allowInLowPowerMode>
+        <minimumHdrPercentOfScreen>0.2</minimumHdrPercentOfScreen>
         <sdrHdrRatioMap>
             <point>
                 <sdrNits>2.0</sdrNits>
@@ -57,6 +57,16 @@
     <screenBrightnessRampDecreaseMaxMillis>3000</screenBrightnessRampDecreaseMaxMillis>
     <ambientLightHorizonLong>3000</ambientLightHorizonLong>
     <ambientLightHorizonShort>1000</ambientLightHorizonShort>
+    <ambientBrightnessChangeThresholds>
+        <brighteningThresholds>
+            <minimum>2</minimum>
+        </brighteningThresholds>
+    </ambientBrightnessChangeThresholds>
+    <ambientBrightnessChangeThresholdsIdle>
+        <brighteningThresholds>
+            <minimum>2</minimum>
+        </brighteningThresholds>
+    </ambientBrightnessChangeThresholdsIdle>
     <evenDimmer enabled="true">
         <transitionPoint>0.002</transitionPoint>
         <brightnessMapping>
