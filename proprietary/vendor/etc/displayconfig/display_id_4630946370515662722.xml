@@ -24,9 +24,9 @@
         <minimumLux>6001</minimumLux>
         <!-- Time limitation for HBM-->
         <timing>
-            <timeWindowSecs>1800</timeWindowSecs>
-            <timeMaxSecs>600</timeMaxSecs>
-            <timeMinSecs>60</timeMinSecs>
+            <timeWindowSecs>0</timeWindowSecs>
+            <timeMaxSecs>0</timeMaxSecs>
+            <timeMinSecs>0</timeMinSecs>
         </timing>
         <!--Refresh rate limitation when the device is in HBM -->
         <!-- <refreshRate>
@@ -36,7 +36,7 @@
         <!-- Thermal limitation for HBM -->
         <thermalStatusLimit>critical</thermalStatusLimit>
         <!-- Low power mode limitation for HBM -->
-        <allowInLowPowerMode>false</allowInLowPowerMode>
+        <allowInLowPowerMode>true</allowInLowPowerMode>
         <minimumHdrPercentOfScreen>0.2</minimumHdrPercentOfScreen>
         <sdrHdrRatioMap>
             <point>
